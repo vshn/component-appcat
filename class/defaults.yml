@@ -94,7 +94,7 @@ parameters:
       appcat:
         registry: ghcr.io
         repository: vshn/appcat
-        tag: v4.200.0
+        tag: v4.201.0
       functionAppcat:
         registry: ${appcat:images:appcat:registry}
         repository: ${appcat:images:appcat:repository}
@@ -112,9 +112,9 @@ parameters:
         repository: vshn/billing-collector-cloudservices
         tag: v4.0.0
       kubectl:
-        registry: docker.io
-        image: bitnamilegacy/kubectl
-        tag: "1.25.15"
+        registry: quay.io
+        image: appuio/oc
+        tag: v4.22
       proxysql:
         registry: docker.io
         image: proxysql/proxysql
@@ -185,6 +185,10 @@ parameters:
     #              the provider can create/update/delete the resource.
     # An empty list disables the feature.
     additionalResourcesAllowed: []
+
+    # A list of allowed label keys that get passed through
+    # from the claim to the namespace.
+    allowedNamespaceLabels: []
     grpcEndpoint: host.docker.internal:9443
     proxyFunction: false
 

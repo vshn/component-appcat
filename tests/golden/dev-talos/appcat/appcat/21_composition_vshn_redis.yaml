@@ -13,7 +13,7 @@ metadata:
     metadata.appcat.vshn.io/zone: lpg
   labels:
     metadata.appcat.vshn.io/offered: 'true'
-    metadata.appcat.vshn.io/revision: debug-v4.200.0
+    metadata.appcat.vshn.io/revision: debug-v4.201.0
     metadata.appcat.vshn.io/serviceID: vshn-redis
     name: vshnredis.vshn.appcat.vshn.io
   name: vshnredis.vshn.appcat.vshn.io
@@ -24,11 +24,12 @@ spec:
   mode: Pipeline
   pipeline:
     - functionRef:
-        name: function-appcat-debug-v4-200-0
+        name: function-appcat-debug-v4-201-0
       input:
         apiVersion: v1
         data:
           additionalResourcesAllowed: '[]'
+          allowedNamespaceLabels: '[]'
           billingEnabled: 'false'
           bucketRegion: rma
           chartRepository: oci://registry-1.docker.io/bitnamicharts/redis
@@ -54,9 +55,9 @@ spec:
           ignoreNamespaceForBilling: vshn-test
           imageRegistry: ghcr.io
           imageRepositoryPrefix: vshn
-          imageTag: v4.200.0
+          imageTag: v4.201.0
           isOpenshift: 'false'
-          kubectl_image: docker.io/bitnamilegacy/kubectl:1.25.15
+          kubectl_image: quay.io/appuio/oc:v4.22
           loadbalancerAnnotations: |
             foo: bar
           maintenanceSA: helm-based-service-maintenance
