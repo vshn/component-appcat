@@ -1,0 +1,63 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: connect-redis-scaled-e2e
+  namespace: appcat-e2e
+spec:
+  backoffLimit: 1
+  template:
+    metadata:
+      labels:
+        e2e-test: redis-e2e
+    spec:
+      restartPolicy: Never
+      activeDeadlineSeconds: 420
+      containers:
+        - name: connect
+          image: dockerhub.vshn.net/library/redis:7
+          imagePullPolicy: IfNotPresent
+          command:
+            - bash
+          args:
+            - -c
+            - |
+              set -Eeuo pipefail
+
+              case "$REDIS_HOST" in
+                redis-master.*) ;;
+                *)
+                  echo "ERROR: stale connection host '$REDIS_HOST', expected redis-master.*"
+                  exit 1
+                  ;;
+              esac
+
+              REDIS_URI="rediss://${REDIS_USERNAME}:${REDIS_PASSWORD}@${REDIS_HOST}:${REDIS_PORT}"
+              CLI=(redis-cli -u "$REDIS_URI" --tls --cert /etc/redis-tls/tls.crt --key /etc/redis-tls/tls.key --cacert /etc/redis-tls/ca.crt)
+
+              KEY="e2e-scale-test"
+              EXPECTED="persistence-check"
+
+              echo "Waiting for $KEY after scaling..."
+              deadline=$((SECONDS + 300))
+              while [ "$SECONDS" -lt "$deadline" ]; do
+                OUT="$("${CLI[@]}" GET "$KEY" 2>/dev/null || true)"
+                if [ "$OUT" = "$EXPECTED" ]; then
+                  echo "Data survived scaling"
+                  exit 0
+                fi
+                echo "got='$OUT', retrying"
+                sleep 2
+              done
+
+              echo "ERROR: GET $KEY did not return '$EXPECTED' after 300s"
+              exit 1
+          envFrom:
+            - secretRef:
+                name: redis-e2e-test-creds
+          volumeMounts:
+            - name: redis-tls-secrets
+              mountPath: /etc/redis-tls
+      volumes:
+        - name: redis-tls-secrets
+          secret:
+            secretName: redis-e2e-test-creds

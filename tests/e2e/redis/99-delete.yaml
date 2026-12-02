@@ -5,6 +5,9 @@ delete:
   - apiVersion: batch/v1
     kind: Job
     name: connect-redis-e2e
+  - apiVersion: batch/v1
+    kind: Job
+    name: connect-redis-scaled-e2e
   - apiVersion: v1
     kind: Pod
     labels:
