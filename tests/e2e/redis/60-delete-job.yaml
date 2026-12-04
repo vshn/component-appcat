@@ -1,0 +1,6 @@
+apiVersion: kuttl.dev/v1beta1
+kind: TestStep
+delete:
+  - apiVersion: batch/v1
+    kind: Job
+    name: connect-redis-scaled-e2e

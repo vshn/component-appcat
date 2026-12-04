@@ -21,7 +21,7 @@ spec:
   mode: Pipeline
   pipeline:
     - functionRef:
-        name: function-appcat-master-v4-201-0
+        name: function-appcat-master-9d8848b71598f2ea0eebcc6b75262051149a9e1c
       input:
         apiVersion: v1
         data:
