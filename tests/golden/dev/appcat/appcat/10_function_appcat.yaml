@@ -4,23 +4,9 @@ metadata:
   annotations:
     argocd.argoproj.io/sync-options: SkipDryRunOnMissingResource=true
     argocd.argoproj.io/sync-wave: '-40'
-  name: function-appcat-debug-fix-registry-precedence
+  name: function-appcat-debug-9d8848b71598f2ea0eebcc6b75262051149a9e1c
 spec:
-  package: ghcr.io/vshn/appcat:fix_registry_precedence-func
-  packagePullPolicy: Always
-  runtimeConfigRef:
-    name: function-appcat
-  skipDependencyResolution: true
----
-apiVersion: pkg.crossplane.io/v1beta1
-kind: Function
-metadata:
-  annotations:
-    argocd.argoproj.io/sync-options: SkipDryRunOnMissingResource=true
-    argocd.argoproj.io/sync-wave: '-40'
-  name: function-appcat-v3-81-1-v4-195-1
-spec:
-  package: ghcr.io/vshn/appcat:v4.195.1-func
+  package: ghcr.io/vshn/appcat:9d8848b71598f2ea0eebcc6b75262051149a9e1c-func
   packagePullPolicy: Always
   runtimeConfigRef:
     name: function-appcat
@@ -77,6 +63,20 @@ metadata:
   name: function-appcat-v4-1-0-v4-200-0
 spec:
   package: ghcr.io/vshn/appcat:v4.200.0-func
+  packagePullPolicy: Always
+  runtimeConfigRef:
+    name: function-appcat
+  skipDependencyResolution: true
+---
+apiVersion: pkg.crossplane.io/v1beta1
+kind: Function
+metadata:
+  annotations:
+    argocd.argoproj.io/sync-options: SkipDryRunOnMissingResource=true
+    argocd.argoproj.io/sync-wave: '-40'
+  name: function-appcat-v4-2-0-v4-201-0
+spec:
+  package: ghcr.io/vshn/appcat:v4.201.0-func
   packagePullPolicy: Always
   runtimeConfigRef:
     name: function-appcat

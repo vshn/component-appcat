@@ -13,7 +13,7 @@ metadata:
     metadata.appcat.vshn.io/zone: lpg
   labels:
     metadata.appcat.vshn.io/offered: 'true'
-    metadata.appcat.vshn.io/revision: debug-fix_registry_precedence
+    metadata.appcat.vshn.io/revision: debug-9d8848b71598f2ea0eebcc6b75262051149a9e1c
     metadata.appcat.vshn.io/serviceID: vshn-mariadb
     name: vshnmariadb.vshn.appcat.vshn.io
   name: vshnmariadb.vshn.appcat.vshn.io
@@ -24,7 +24,7 @@ spec:
   mode: Pipeline
   pipeline:
     - functionRef:
-        name: function-appcat-debug-fix-registry-precedence
+        name: function-appcat-debug-9d8848b71598f2ea0eebcc6b75262051149a9e1c
       input:
         apiVersion: v1
         data:
@@ -54,7 +54,7 @@ spec:
           ignoreNamespaceForBilling: vshn-test
           imageRegistry: docker.io
           imageRepositoryPrefix: bitnamilegacy
-          imageTag: fix_registry_precedence
+          imageTag: 9d8848b71598f2ea0eebcc6b75262051149a9e1c
           isOpenshift: 'false'
           loadbalancerAnnotations: ''
           maintenanceSA: helm-based-service-maintenance
