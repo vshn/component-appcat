@@ -4,9 +4,9 @@ metadata:
   annotations:
     argocd.argoproj.io/sync-options: SkipDryRunOnMissingResource=true
     argocd.argoproj.io/sync-wave: '-40'
-  name: function-appcat-debug-9d8848b71598f2ea0eebcc6b75262051149a9e1c
+  name: function-appcat-debug-fix-fogejo-cache-config
 spec:
-  package: ghcr.io/vshn/appcat:9d8848b71598f2ea0eebcc6b75262051149a9e1c-func
+  package: ghcr.io/vshn/appcat:fix-fogejo-cache-config-func
   packagePullPolicy: Always
   runtimeConfigRef:
     name: function-appcat
