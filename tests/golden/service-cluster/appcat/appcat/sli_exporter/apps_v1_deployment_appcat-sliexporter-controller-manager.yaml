@@ -27,7 +27,7 @@ spec:
           env:
             - name: KUBECONFIG
               value: /.kube/config
-          image: ghcr.io/vshn/appcat:fix_forgejo_quoting
+          image: ghcr.io/vshn/appcat:684dd4288e7b8ea1a5ede23d1b3a599d0ad19184
           imagePullPolicy: IfNotPresent
           livenessProbe:
             httpGet:

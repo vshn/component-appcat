@@ -22,7 +22,7 @@ spec:
   mode: Pipeline
   pipeline:
     - functionRef:
-        name: function-appcat-master-fix-forgejo-quoting
+        name: function-appcat-master-684dd4288e7b8ea1a5ede23d1b3a599d0ad19184
       input:
         apiVersion: v1
         data:

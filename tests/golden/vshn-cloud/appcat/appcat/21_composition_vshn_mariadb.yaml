@@ -13,7 +13,7 @@ metadata:
     metadata.appcat.vshn.io/zone: rma1
   labels:
     metadata.appcat.vshn.io/offered: 'true'
-    metadata.appcat.vshn.io/revision: master-fix_forgejo_quoting
+    metadata.appcat.vshn.io/revision: master-684dd4288e7b8ea1a5ede23d1b3a599d0ad19184
     metadata.appcat.vshn.io/serviceID: vshn-mariadb
     name: vshnmariadb.vshn.appcat.vshn.io
   name: vshnmariadb.vshn.appcat.vshn.io
@@ -24,7 +24,7 @@ spec:
   mode: Pipeline
   pipeline:
     - functionRef:
-        name: function-appcat-master-fix-forgejo-quoting
+        name: function-appcat-master-684dd4288e7b8ea1a5ede23d1b3a599d0ad19184
       input:
         apiVersion: v1
         data:
@@ -54,7 +54,7 @@ spec:
           ignoreNamespaceForBilling: vshn-test
           imageRegistry: dockerhub.vshn.net
           imageRepositoryPrefix: bitnamilegacy
-          imageTag: fix_forgejo_quoting
+          imageTag: 684dd4288e7b8ea1a5ede23d1b3a599d0ad19184
           isOpenshift: 'true'
           loadbalancerAnnotations: ''
           maintenanceSA: helm-based-service-maintenance

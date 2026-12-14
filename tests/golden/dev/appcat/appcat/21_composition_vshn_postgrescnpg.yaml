@@ -15,7 +15,7 @@ metadata:
     metadata.appcat.vshn.io/zone: lpg
   labels:
     metadata.appcat.vshn.io/offered: 'true'
-    metadata.appcat.vshn.io/revision: debug-fix_forgejo_quoting
+    metadata.appcat.vshn.io/revision: debug-684dd4288e7b8ea1a5ede23d1b3a599d0ad19184
     metadata.appcat.vshn.io/serviceID: vshn-postgresqlcnpg
     name: vshnpostgrescnpg.vshn.appcat.vshn.io
   name: vshnpostgrescnpg.vshn.appcat.vshn.io
@@ -26,7 +26,7 @@ spec:
   mode: Pipeline
   pipeline:
     - functionRef:
-        name: function-appcat-debug-fix-forgejo-quoting
+        name: function-appcat-debug-684dd4288e7b8ea1a5ede23d1b3a599d0ad19184
       input:
         apiVersion: v1
         data:
@@ -56,7 +56,7 @@ spec:
           httpGatewayName: ''
           httpGatewayNamespace: ''
           ignoreNamespaceForBilling: vshn-test
-          imageTag: fix_forgejo_quoting
+          imageTag: 684dd4288e7b8ea1a5ede23d1b3a599d0ad19184
           isOpenshift: 'false'
           kubectl_image: quay.io/appuio/oc:v4.22
           loadbalancerAnnotations: |
