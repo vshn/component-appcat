@@ -4,9 +4,9 @@ metadata:
   annotations:
     argocd.argoproj.io/sync-options: SkipDryRunOnMissingResource=true
     argocd.argoproj.io/sync-wave: '-40'
-  name: function-appcat-master-9d8848b71598f2ea0eebcc6b75262051149a9e1c
+  name: function-appcat-master-684dd4288e7b8ea1a5ede23d1b3a599d0ad19184
 spec:
-  package: ghcr.io/vshn/appcat:9d8848b71598f2ea0eebcc6b75262051149a9e1c-func
+  package: ghcr.io/vshn/appcat:684dd4288e7b8ea1a5ede23d1b3a599d0ad19184-func
   packagePullPolicy: IfNotPresent
   runtimeConfigRef:
     name: function-appcat

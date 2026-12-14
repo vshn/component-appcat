@@ -94,7 +94,7 @@ parameters:
       appcat:
         registry: ghcr.io
         repository: vshn/appcat
-        tag: 9d8848b71598f2ea0eebcc6b75262051149a9e1c
+        tag: 684dd4288e7b8ea1a5ede23d1b3a599d0ad19184
       functionAppcat:
         registry: ${appcat:images:appcat:registry}
         repository: ${appcat:images:appcat:repository}
