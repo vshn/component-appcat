@@ -51,6 +51,13 @@ spec:
               fi
 
               echo "SET/GET round-trip successful"
+
+              SCALE_KEY="e2e-scale-test"
+              SCALE_VALUE="persistence-check"
+
+              echo "SET $SCALE_KEY"
+              "${CLI[@]}" SET "$SCALE_KEY" "$SCALE_VALUE" >/dev/null
+              echo "SET $SCALE_KEY successful"
           envFrom:
             - secretRef:
                 name: redis-e2e-test-creds

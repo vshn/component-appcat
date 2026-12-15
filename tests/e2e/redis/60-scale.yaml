@@ -1,0 +1,15 @@
+apiVersion: vshn.appcat.vshn.io/v1
+kind: VSHNRedis
+metadata:
+  labels:
+    appcat.vshn.io/provider-config: kind
+  name: redis-e2e-test
+spec:
+  parameters:
+    instances: 3
+    security:
+      deletionProtection: false
+    size:
+      plan: standard-2
+  writeConnectionSecretToRef:
+    name: redis-e2e-test-creds
