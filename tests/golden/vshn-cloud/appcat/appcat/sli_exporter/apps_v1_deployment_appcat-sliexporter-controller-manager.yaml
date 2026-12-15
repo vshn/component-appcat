@@ -25,7 +25,7 @@ spec:
             - --health-probe-bind-address=:8081
             - --metrics-bind-address=127.0.0.1:8080
           env: []
-          image: ghcr.io/vshn/appcat:684dd4288e7b8ea1a5ede23d1b3a599d0ad19184
+          image: ghcr.io/vshn/appcat:v4.202.0
           imagePullPolicy: IfNotPresent
           livenessProbe:
             httpGet:

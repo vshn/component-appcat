@@ -4,9 +4,9 @@ metadata:
   annotations:
     argocd.argoproj.io/sync-options: SkipDryRunOnMissingResource=true
     argocd.argoproj.io/sync-wave: '-40'
-  name: function-appcat-debug-684dd4288e7b8ea1a5ede23d1b3a599d0ad19184
+  name: function-appcat-debug-v4-202-0
 spec:
-  package: ghcr.io/vshn/appcat:684dd4288e7b8ea1a5ede23d1b3a599d0ad19184-func
+  package: ghcr.io/vshn/appcat:v4.202.0-func
   packagePullPolicy: Always
   runtimeConfigRef:
     name: function-appcat

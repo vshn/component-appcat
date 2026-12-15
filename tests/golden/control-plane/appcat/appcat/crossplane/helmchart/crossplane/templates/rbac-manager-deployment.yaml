@@ -26,7 +26,7 @@ spec:
   template:
     metadata:
       annotations:
-        function-revision: 684dd4288e7b8ea1a5ede23d1b3a599d0ad19184
+        function-revision: v4.202.0
       labels:
         app: crossplane-rbac-manager
         app.kubernetes.io/component: cloud-infrastructure-controller
