@@ -11,7 +11,7 @@ delete:
   - apiVersion: v1
     kind: Pod
     labels:
-      e2e-test: redis
+      e2e-test: redis-e2e
   - apiVersion: vshn.appcat.vshn.io/v1
     kind: VSHNRedis
     name: redis-e2e-test
