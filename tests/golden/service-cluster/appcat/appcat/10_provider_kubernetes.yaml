@@ -200,6 +200,7 @@ rules:
       - patch
       - create
       - delete
+      - deletecollection
   - apiGroups:
       - batch
     resources:
