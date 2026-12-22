@@ -4,11 +4,14 @@ delete:
   # This will wait until resources are really gone
   - apiVersion: batch/v1
     kind: Job
-    name: connect-redis
+    name: connect-redis-e2e
+  - apiVersion: batch/v1
+    kind: Job
+    name: connect-redis-scaled-e2e
   - apiVersion: v1
     kind: Pod
     labels:
-      e2e-test: redis
+      e2e-test: redis-e2e
   - apiVersion: vshn.appcat.vshn.io/v1
     kind: VSHNRedis
     name: redis-e2e-test
