@@ -4,9 +4,9 @@ metadata:
   annotations:
     argocd.argoproj.io/sync-options: SkipDryRunOnMissingResource=true
     argocd.argoproj.io/sync-wave: '-40'
-  name: function-appcat-debug-v4-202-0
+  name: function-appcat-debug-fix-apiserver-nilpointer
 spec:
-  package: ghcr.io/vshn/appcat:v4.202.0-func
+  package: ghcr.io/vshn/appcat:fix_apiserver_nilpointer-func
   packagePullPolicy: Always
   runtimeConfigRef:
     name: enable-proxy
