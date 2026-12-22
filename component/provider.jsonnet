@@ -130,7 +130,7 @@ local providerRBAC = {
       {
         apiGroups: [ 'batch' ],
         resources: [ 'jobs', 'cronjobs' ],
-        verbs: [ 'get', 'list', 'watch', 'update', 'patch', 'create', 'delete' ],
+        verbs: [ 'get', 'list', 'watch', 'update', 'patch', 'create', 'delete', 'deletecollection' ],
       },
       {
         apiGroups: [ 'batch' ],
