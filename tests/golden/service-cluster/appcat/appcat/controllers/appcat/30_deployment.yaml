@@ -44,7 +44,7 @@ spec:
                 }
             - name: CROSSPLANE_EXTRA_RESOURCES
               value: ''
-          image: ghcr.io/vshn/appcat:v4.202.0
+          image: ghcr.io/vshn/appcat:34eb5ef8920634ab0dc9006636f086f5e5490974
           imagePullPolicy: IfNotPresent
           livenessProbe:
             httpGet:
