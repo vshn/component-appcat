@@ -31,7 +31,7 @@ spec:
             - --secure-port=9443
             - --tls-cert-file=/apiserver.local.config/certificates/tls.crt
             - --tls-private-key-file=/apiserver.local.config/certificates/tls.key
-          image: ghcr.io/vshn/appcat:fix_apiserver_nilpointer
+          image: ghcr.io/vshn/appcat:34eb5ef8920634ab0dc9006636f086f5e5490974
           imagePullPolicy: Always
           livenessProbe:
             failureThreshold: 3

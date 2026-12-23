@@ -39,7 +39,7 @@ spec:
                 }
             - name: CROSSPLANE_EXTRA_RESOURCES
               value: ''
-          image: ghcr.io/vshn/appcat:fix_apiserver_nilpointer
+          image: ghcr.io/vshn/appcat:34eb5ef8920634ab0dc9006636f086f5e5490974
           imagePullPolicy: Always
           livenessProbe:
             httpGet:
