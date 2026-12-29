@@ -19,16 +19,6 @@ rules:
       - ''
     resources:
       - namespaces
-    verbs:
-      - create
-      - delete
-      - get
-      - list
-      - update
-      - watch
-  - apiGroups:
-      - ''
-    resources:
       - secrets
     verbs:
       - get
@@ -57,11 +47,6 @@ rules:
       - subjectaccessreviews
     verbs:
       - create
-      - delete
-      - get
-      - list
-      - update
-      - watch
   - apiGroups:
       - k8up.io
     resources:
